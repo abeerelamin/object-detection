@@ -67,6 +67,7 @@ The application is deployed online and accessible here:
 https://object-detection-wxxo.onrender.com
 
 ## Demo
+<img width="1553" height="808" alt="Screenshot 2026-03-29 224739" src="https://github.com/user-attachments/assets/b524646e-d9f2-47d8-b0b8-7596a1a740d6" />
 
 
 ---
